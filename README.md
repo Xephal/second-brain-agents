@@ -21,3 +21,5 @@ Template de « second cerveau » en markdown, construit au fil de l'eau par un a
 | `brain/index.md` | Carte d'entrée du cerveau |
 | `brain/glossaire.md` | Acronymes et jargon |
 | `brain/questions.md` | Ce qu'on ne sait pas encore, à qui demander |
+| `skills/` | Procédures versionnées : ranger l'inbox, passation, audit hebdo, s'améliorer |
+| `passations/` | Résultats des tests à froid et des audits |

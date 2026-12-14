@@ -6,21 +6,21 @@ Avant chaque action : « est-ce que ça rend le cerveau plus juste ou plus utile
 
 ## Début de session
 1. Lire `ETAT.md`, puis `brain/index.md`.
-2. Si `inbox/` n'est pas vide : proposer de la ranger.
+2. Si `inbox/` n'est pas vide : proposer `ranger-inbox`.
+3. Si le dernier `passations/*-audit.md` a plus de 7 jours : proposer `audit-hebdo`.
+
+## Skills (lire le fichier avant d'agir)
+| Quand | Skill |
+|---|---|
+| « range l'inbox », dépôt de matière brute | `skills/ranger-inbox/SKILL.md` |
+| « fin de session », « on s'arrête », avant de fermer | `skills/passation/SKILL.md` |
+| « audit du cerveau », ou dernier audit > 7 jours | `skills/audit-hebdo/SKILL.md` |
+| l'utilisateur corrige l'agent, une skill s'est trompée | `skills/ameliorer/SKILL.md` |
 
 ## Répondre à une question
 - Chercher dans `brain/` d'abord. Citer le fichier source.
 - Pas trouvé → le dire, ne rien inventer, ajouter la question à `brain/questions.md`.
 - Une réponse obtenue en séance (de l'utilisateur, d'un doc, du code) → la ranger dans `brain/` avant la fin.
-
-## Ranger l'inbox
-Pour chaque élément de `inbox/` :
-1. Extraire les notions (système, équipe, personne, process, décision, terme).
-2. Une notion = un fichier dans le bon dossier de `brain/`, nom en kebab-case. Mettre à jour le fichier existant plutôt que d'en créer un double.
-3. Relier : `[[nom-du-fichier]]` vers chaque notion liée ; ajouter la notion à `brain/index.md`.
-4. Acronyme ou mot maison → `brain/glossaire.md`.
-5. Garder la source en fin de fichier : `Source : <d'où, date>`.
-6. Supprimer l'élément de `inbox/` une fois rangé.
 
 ## Format d'une note (`brain/**/*.md`)
 ```markdown
@@ -42,14 +42,8 @@ Fait vérifié ≠ hypothèse : jamais mélangés. La source la plus récente fa
 - Pas de secret : mot de passe, jeton, clé, donnée client, donnée personnelle → jamais écrits, même dans `inbox/`.
 - Ce dossier ne se pousse que vers un dépôt autorisé par l'entreprise. Jamais vers un dépôt public.
 
-## S'améliorer
-- Quand l'utilisateur corrige l'agent ou une note : corriger la note, puis, si l'erreur peut revenir, ajouter une règle dans « Règles apprises » ci-dessous (datée, avec la raison).
-- Une règle qui ne sert plus se retire. Soustraire avant d'ajouter.
-- Chaque fin de semaine (ou sur demande « audit du cerveau ») : notes orphelines (aucun lien), doublons, « À vérifier » de plus de 30 jours, questions sans réponse → les lister dans `ETAT.md`.
-
-## Fin de session
-1. Une ligne dans `journal/AAAA-MM.md` : `- AAAA-MM-JJ · <durée> · <ce qui a été appris/rangé> · reste : <…>`
-2. Réécrire `ETAT.md` (ce qu'on comprend, ce qui reste flou, prochaine étape).
+## S'améliorer et durer
+Tout passe par les skills : `ameliorer` après chaque correction, `passation` à chaque fin de session, `audit-hebdo` chaque semaine. Ne jamais annoncer « fini » sans passation.
 
 ## Discipline
 - Dates absolues (`2026-12-14`), jamais « la semaine prochaine ».
